@@ -87,6 +87,8 @@ Labels are automated predictions and may be affected by lighting, exposure, and 
 
 ## 🛠️ Usage
 
+The inference code and model are available in our [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1jPVDyY0m_WH9VRwS6uaEtLyAhiWKF7ye). The inference code was fully AI-generated using GPT-6.1 Sol. The shared model differs from the model used in the paper and does not achieve the same results reported in the paper.
+
 Training script and other stuff will come out soon.
 
 ## Annotations.
