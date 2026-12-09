@@ -74,12 +74,20 @@ chmod +x data/dataset_creation/create_data.sh
 
 ---
 
+
+## Additional full open data
+
+The SkinToneNet–FaceCaption collection contains 877,521 curated face crops from FaceCaption-15M.
+Each crop has a model-predicted Monk Skin Tone (MST) class from 1 (lightest) to 10 (darkest).
+The export includes 300 × 300 RGB JPEGs and metadata linking each crop to its upstream record.
+Labels are automated predictions and may be affected by lighting, exposure, and image processing.
+
+- **Download from the source:** Download the parquet and use the original download script from [FaceCaption-15M](https://huggingface.co/datasets/OpenFace-CQUPT/FaceCaption-15M). Download our [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1jPVDyY0m_WH9VRwS6uaEtLyAhiWKF7ye) and match its `image_id` to the upstream records to apply the predicted MST labels in `class` to the 877,521 curated crops.
+- **Request our full dataset ZIP:** We can share `facecaption_15m_300x300.zip`, containing both the images and `metadata.csv`, under CC BY-NC with an additional no-redistribution condition. Complete [this request form](https://forms.gle/1m1svvUe22iXZ1HLA) to request access.
+
 ## 🛠️ Usage
 
 Training script and other stuff will come out soon.
-
-
-
 
 ## Annotations.
 
